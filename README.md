@@ -14,7 +14,7 @@ Every number reported in the paper can be traced to a file in this repository.
 | [`extraction/`](extraction/) | Data extraction per study (RQ1–RQ3) | Sec. V, Table VII |
 | [`prisma/`](prisma/) | PRISMA 2020 diagram (editable HTML and PNG) | Fig. 2 |
 | [`scripts/`](scripts/) | `dedup.py` (de-duplication) and `render_prisma.py` | — |
-| [`PROMPTS.md`](PROMPTS.md) | Division of work between the author and the AI assistant and the essential prompts; complete log in `prompts/full_log/` | Appendix A |
+| [`PROMPTS.md`](PROMPTS.md) | How the review was carried out, the division of work and the essential prompts; prompt log in `prompts/appendix_prompt_log.md` | Appendix A |
 
 ## How to reproduce
 

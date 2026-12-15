@@ -1,0 +1,123 @@
+#,Decision,Reason / RQ,Title,Year,Venue,Type,DOI
+1,Must read,"RQ1 framework, rigor levels",Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants,2026,arXiv,Preprint,10.48550/arxiv.2602.00180
+2,Must read,RQ1/RQ3 conceptual foundations,Spec-Driven Development for Agentic Software Engineering: Harnessing Human-Agent Teamwork,2026,arXiv,Preprint,10.48550/arxiv.2609.00252
+3,Must read,"RQ2/RQ3 empirical, practice gap",Spec-Driven Development as Prescribed and as Practiced,2026,arXiv,Preprint,10.48550/arxiv.2608.25202
+4,Must read,RQ1 tool comparison,From Prompt to Process: Process Taxonomy and Comparative Assessment of Frameworks Supporting AI Software Development Agents,2026,arXiv,Preprint,10.48550/arxiv.2606.04967
+5,Must read,"RQ2 empirical, Spec Kit vs OpenSpec",Citation Discipline in Spec-Driven Development: Cross-Model Empirical Study,2026,arXiv,Preprint,10.48550/arxiv.2606.30689
+6,Must read,RQ2 empirical,From Vibe to Spec: An Empirical Study to Demystify Specifications in Code Generation,2026,ASE,Peer-reviewed,10.1145/3832783.3837515
+7,Must read,RQ1/RQ2,LLM-Assisted Repository-Level Generation with Structured Spec-Driven Engineering,2026,FSE,Peer-reviewed,10.1145/3803437.3805567
+8,Must read,RQ2 empirical,Benchmarking Planning in AI Coding Agents: Cross-Model Study of Four Planning Surfaces,2026,Eng. Proc. (MDPI),Peer-reviewed,10.3390/engproc2026153011
+9,Must read,RQ2 empirical (strong design),Specification Before Generation: Pre-Registered Five-Model Paired Evaluation,2026,arXiv,Preprint,10.48550/arxiv.2609.23270
+10,Must read,RQ2 practice,From Requirements to Code: Developer Practices in LLM-Assisted SE,2025,RE,Peer-reviewed,10.1109/re63999.2025.00032
+11,Must read,"RQ2/RQ3 limits of plain SDD (65 rounds, 9 h fixes)",Execution Control Harness for Governed LLM-Based Code Generation,2026,IISA,Peer-reviewed,10.1109/iisa71656.2026.11705535
+12,Must read,"RQ2 compares basic prompting, context engineering and SDD",Evaluating AI-Generated Code Quality across Prompting Strategies,2026,JCSSE,Peer-reviewed,10.1109/jcsse68839.2026.11596963
+13,Included,RQ1/RQ2 Spec Kit,Spec Kit Agents: Context-Grounded Agentic Workflows,2026,arXiv,Preprint,10.48550/arxiv.2604.05278
+14,Included,RQ1 framework,SDAD: Spec-Driven Agentic Development for the AI-Native SDLC,2026,arXiv,Preprint,10.48550/arxiv.2608.20341
+15,Included,RQ1/RQ2 education,A Lean and Spec-Driven AI-Assisted SDLC for Applied AI Education (AI-SDLC),2026,arXiv,Preprint,10.48550/arxiv.2609.24348
+16,Included,RQ2 education,Practical Implementation Report on Introducing SDD Using AI Agents in Software Development PBL,2026,arXiv,Preprint,10.48550/arxiv.2608.30572
+17,Included,RQ1/RQ2,WiseSpec: Requirements-Driven Agents for Code Generation,2026,ASE,Peer-reviewed,10.1145/3832783.3844573
+18,Included,RQ2 empirical (Google),Grounding AI Agents in Contracts: Empirical Evaluation of Spec-Driven Test Generation,2026,SDD Life Cycle Workshop,Peer-reviewed,10.1145/3842652.3843195
+19,Included,RQ1 conceptual,From Generation to Governance: Conceptual Framework for SDD with LLMs,2026,MODELS,Peer-reviewed,10.1145/3837062.3838892
+20,Included,RQ1 framework,Spec-Driven AI: A Multiagent Framework for Specification-Centric SDLC Automation,2026,ICSME,Peer-reviewed,10.1109/icsme67971.2026.00092
+21,Included,RQ2 industry case,Spec-Graph Meta-framework for AI-Assisted Software Development: An Industry Case,2026,Agentic AI SD Workshop,Peer-reviewed,10.1145/3843282.3844432
+22,Included,RQ2 experience,A Spec-Driven Workflow for AI-Assisted Domain-Driven Development: Insights from Practice,2026,LLM4Code,Peer-reviewed,10.1145/3786181.3788721
+23,Included,RQ1 framework,CARET: SDD Framework for Contract-Aware Repository Editing and Governed Agentic Code Generation,2026,Procedia CS,Peer-reviewed,10.1016/j.procs.2026.09.499
+24,Included,RQ3 risks,Letting the AI Decide What the AI Should Code? Responsibility in Requirements-Driven Software Evolution,2026,RE,Peer-reviewed,10.1109/re68928.2026.00050
+25,Included,RQ1 spec elicitation,COSPEC: Specification Elicitation Framework for Context Co-Construction with LLMs,2026,Software (MDPI),Peer-reviewed,10.3390/software5040044
+26,Included,RQ1 framework,The EPIC Framework for Spec-Driven Development,2026,arXiv,Preprint,10.48550/arxiv.2610.07534
+27,Included,RQ2 empirical,A Gated Spec-Driven Workflow: Audit-Trail Study of Coding-Agent Work,2026,arXiv,Preprint,10.48550/arxiv.2611.05094
+28,Included,RQ3 education/ownership,Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code,2026,arXiv,Preprint,10.48550/arxiv.2611.21501
+29,Included,RQ1,Introducing Consort: A Spec-First Agent Framework for Enforced TDD,2026,arXiv,Preprint,10.48550/arxiv.2609.09671
+30,Included,RQ1/RQ3 spec drift,"The Spec Growth Engine: Spec-Anchored, Code-Coupled, Drift-Enforced Architecture",2026,arXiv,Preprint,10.48550/arxiv.2606.27045
+31,Included,RQ2 benchmark,Specification-Driven Development Benchmark: Security Knowledge Transition,2026,arXiv,Preprint,10.48550/arxiv.2606.00167
+32,Included,RQ3,The Productivity-Reliability Paradox: Specification-Driven Governance,2026,arXiv,Preprint,10.48550/arxiv.2605.01160
+33,Included,RQ2 benchmark,SWE-AGI: Benchmarking Specification-Driven Software Construction,2026,arXiv,Preprint,10.48550/arxiv.2602.09447
+34,Included,RQ2/RQ3 security,Constitutional SDD: Enforcing Security by Construction in AI-Assisted Code Generation,2026,arXiv,Preprint,10.48550/arxiv.2602.02584
+35,Included,RQ2 (W7163720928),Evaluation of SDD for Sustainable and Reproducible AI-Generated Code (KTH thesis),2026,KTH DiVA,Thesis,
+36,Included,RQ2 (W7214246646),TDD vs SDD with AI-Assisted Code Generation: A Comparative Study (KTH thesis),2026,KTH DiVA,Thesis,
+37,Included,RQ1/RQ3,Requirements Development and Formalization for Reliable Code Generation: Multi-Agent Vision,2025,ASE,Peer-reviewed,10.1109/ase63991.2025.00345
+38,Included,RQ2/RQ3 spec quality,Smells Like Trouble: Impact of Requirements Quality on LLM-Supported SE,2025,RE,Peer-reviewed,10.1109/re63999.2025.00075
+39,Included,RQ2 industry (Scania),Towards Specification-Driven LLM-Based Generation of Embedded Automotive Software,2024,AISoLA (LNCS),Peer-reviewed,10.1007/978-3-031-75434-0_9
+40,Included,RQ1/RQ2 early work,Requirements are All You Need: From Requirements to Code with LLMs,2024,RE,Peer-reviewed,10.1109/re59067.2024.00049
+41,Included,RQ2 evidence of spec files in real repos,AgentTorrent: Dataset of Context and Harness Engineering Artifacts on GitHub,2026,arXiv,Preprint,10.48550/arxiv.2611.15436
+42,Included,RQ2 empirical study of SDD in practice,Beyond Code Generation: Understanding AI-First Software Development in Practice,2026,SBES,Peer-reviewed,10.5753/sbes.2026.27553
+43,Included,RQ1/RQ2 Spec Kit taxonomy and artifact analysis,"From Vibe Coding to Specification-Driven Agentic Development: Taxonomy, Lifecycle, Empirical Analysis",2026,Zenodo,Preprint,10.5281/zenodo.20849294
+44,Included,RQ1 spec layer for codebase maintenance,From Reading Code to Reading Spec: A Verified Layer for LLM-Driven Codebase Maintenance,2026,arXiv,Preprint,10.48550/arxiv.2609.06383
+45,Check full text,Thesis; full text may not be open,Evaluating Spec-Driven Workflows in Agentic Code Generation (thesis),2026,NVA Norway,Thesis,
+46,Check full text,No abstract; read intro to decide,Industrial Deployment of an AI Multi-Agent System for Requirements-Driven Code Verification,2026,FSE,Peer-reviewed,10.1145/3803437.3805221
+47,Check full text,No abstract; peer-reviewed position on MDE + SDD,Aligning Model-Driven Engineering and Spec-Driven Development for Agentic AI SE,2026,J. Object Technology,Peer-reviewed,10.5381/jot.2026.25.3.c1
+48,Check full text,No abstract; empirical study,Enhancing SDD with LLM-Generated Transition Diagrams: An Empirical Evaluation,2026,IIAI-AAI,Peer-reviewed,10.23919/iiai-aaicps00095.2026.00030
+49,Check full text,No abstract; check method,Specification-Driven Application Skeleton Generation Using a Multi-agent System,2026,MEDI (LNCS),Peer-reviewed,10.1007/978-3-032-19865-5_26
+50,Related work,"Study design only, no results yet; cite in Sec 6",Understanding Specification-Driven Code Generation with LLMs: An Empirical Study Design,2026,arXiv (SANER RR),Peer-reviewed,10.48550/arxiv.2601.03878
+51,Related work,Vision paper; cite in Sec 6,Re-Imagining Software Visualization for Spec-Driven Development,2026,VISSOFT,Peer-reviewed,10.1109/vissoft71254.2026.00044
+52,Related work,Vision paper; cite in Sec 6,From Code Review to Spec-Driven Contracts: A Vision for Auditable AIware Systems,2026,AIware,Peer-reviewed,10.1145/3805760.3814898
+53,Related work,Book chapter on tools; cite for RQ1 tool table,Tools for Spec-Driven Development (book chapter),2026,Apress,Book,10.1007/979-8-8688-2851-5_7
+54,Related work,Position paper; cite in Sec 5,The Specification Paradox: Rethinking RE in the Age of AI,2026,arXiv,Preprint,10.48550/arxiv.2608.16618
+55,Related work,Conceptual position; cite in Sec 5,SDD as the Foundation of AI-Native Enterprise Software Engineering,2026,arXiv,Preprint,10.48550/arxiv.2607.16680
+56,Related work,Book chapter on Kiro; cite for RQ1 tool table,Improving Efficiencies ... with Amazon QuickSuite and Kiro (book chapter),2026,Apress,Book,10.1007/979-8-8688-3112-6_6
+57,Related work,Protocol only; cite in Sec 2.5,Systematic Mapping Protocol: GenAI-Augmented Requirements Engineering,2026,arXiv,Preprint,10.48550/arxiv.2611.23349
+58,Related work,Dataset; cite in Sec 6,STORY2DIFF: Dataset Linking User Stories to Code Changes,2026,arXiv,Preprint,10.48550/arxiv.2610.39872
+59,Related work,BDD + LLM; cite in Sec 2.3,Automated Java Glue Code Generation for Behavior-Driven Development,2026,arXiv,Preprint,10.48550/arxiv.2607.19703
+60,Related work,Vibe coding evidence; cite in Sec 2.2,Decoding Human-LLM Collaboration in Coding: Multi-Turn Conversations in the Wild,2025,arXiv,Preprint,10.48550/arxiv.2512.10493
+61,Background,"Cited in Sec 1, not a primary SDD study",METR: Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity,2025,arXiv,Preprint,10.48550/arxiv.2507.09089
+62,Background,Cited in Sec 2.1,SWE-bench: Can Language Models Resolve Real-World GitHub Issues?,2024,ICLR,Peer-reviewed,10.48550/arxiv.2310.06770
+63,Background,Cited in Sec 2.3 (tests as specs),Test-Driven Development and LLM-based Code Generation,2024,ASE,Peer-reviewed,10.1145/3691620.3695527
+64,Background,Cited in Sec 2.2,Vibe Coding: Programming Through Conversation with Artificial Intelligence,2025,arXiv,Preprint,10.48550/arxiv.2506.23253
+65,Excluded (scope),"IC5: early-phase sketching, not code generation",From Sketches to Specs: AI-Assisted Lightweight Metamodeling for SDD,2026,REW,Peer-reviewed,10.1109/rew72749.2026.00061
+66,Excluded (scope),IC5: domain-specific (game development),GD-KS: A Spec-Driven Multi-Agent Framework for LLM-Assisted Game Development,2026,SBGames,Peer-reviewed,10.5753/sbgames.2026.26161
+67,Excluded (scope),IC5: domain-specific (file systems),Generative File Systems: Specification-Driven Synthesis and Evolution via LLMs,2026,ACM TOS,Peer-reviewed,10.1145/3844149
+68,Excluded (scope),IC5: single quality attribute (fairness),Specification-Driven Governance for Fairness-by-Design in Agentic SE,2026,arXiv,Preprint,10.48550/arxiv.2611.03231
+69,Excluded (scope),IC5: formal verification focus,Modern SE with Verification Agents: A Spec-First Architecture,2026,arXiv,Preprint,10.48550/arxiv.2611.02285
+70,Excluded (scope),IC5: database migration,Specification Portability Across LLM Development Agents,2026,arXiv,Preprint,10.48550/arxiv.2608.21208
+71,Excluded (scope),"IC5: autonomous self-evolving systems, not developer workflow",The Kitchen Loop: User-Spec-Driven Development for a Self-Evolving Codebase,2026,arXiv,Preprint,10.48550/arxiv.2603.25697
+72,Excluded (scope),"EC1: tests agent session structure, not specifications",Evaluating Spec-Driven Agentic Development: Controlled Experiments in an AI-Native SDLC,2026,OSF,Preprint,10.17605/osf.io/6f5pq
+73,Excluded (scope),IC5: testing technique,Spec-Driven PBT: Semantic Invariants for Agentic Property-based Testing,2026,arXiv,Preprint,10.48550/arxiv.2611.15920
+74,Excluded (scope),IC5: code translation / migration,SpeC2Rust: Specification-Driven Repository-Level C-to-Rust Translation,2026,arXiv,Preprint,10.48550/arxiv.2610.34141
+75,Excluded (scope),IC5: database migration,Leakage-Resistant Evaluation of AI-Generated DB Specifications in Spec-Driven Migration,2026,arXiv,Preprint,10.48550/arxiv.2610.12778
+76,Excluded (scope),IC5: data pipelines,Separating AI-Assisted Authoring from Governed Execution via Specification-Driven Composition,2026,Research Square,Preprint,10.21203/rs.3.rs-10898472/v1
+77,Excluded (scope),IC5: domain-specific (operating systems),OSFoundry: Building and Evolving Operating Systems with Specification-Guided Agents,2026,arXiv,Preprint,10.48550/arxiv.2609.25018
+78,Excluded (scope),IC5: infrastructure configuration,Specification-Driven DevOps for Multi-Service Environments,2026,arXiv,Preprint,10.48550/arxiv.2607.25141
+79,Excluded (scope),IC5: code translation,Specification-Driven Code Translation Powered by LLMs: How Far Are We?,2026,JSS,Peer-reviewed,10.1016/j.jss.2026.112964
+80,Excluded (scope),IC5: domain-specific (monitoring),Evolution-Aware Specification-Driven Synthesis of Monitoring Systems by LLMs,2026,IMMS,Peer-reviewed,10.15276/imms.v16.no3.424
+81,Excluded (scope),IC5: domain-specific (game development),Facilitating Game Development From Requirements to Code with LLMs (thesis),2026,UWSpace,Thesis,
+82,Excluded (scope),IC5: domain-specific (scientific code),From Paper to Program: Specification-Guided Implementation of Quantum Algorithms with LLMs,2026,arXiv,Preprint,10.48550/arxiv.2604.04089
+83,Excluded (scope),EC1: no specification workflow,One Developer Is All You Need: AI-Augmented One-Person Squad in a Brownfield Enterprise,2026,arXiv,Preprint,10.48550/arxiv.2605.18461
+84,Excluded (quality),"QA: low-tier venue, no evaluation",SDD for Enterprise Agentic SE: A Governance Framework,2026,WJARR,Peer-reviewed,10.30574/wjarr.2026.31.3.2332
+85,Excluded (quality),"EC6: self-published, lifecycle gates not specs",Artifact Gate Evaluation for AI-Assisted Software Delivery: Controlled Study,2026,SSRN,Preprint,10.2139/ssrn.6940958
+86,Excluded (quality),"QA: student conference, prompt templates only",Systematizing AI-Assisted Web Development with C.O.M.P.A.S.S. and D.I.A.L.,2025,SCOReD,Peer-reviewed,10.1109/scored68498.2025.11398971
+87,Excluded (quality),"QA: no abstract, low-visibility venue",Specification-Driven Development as Structured Approach for Source Code Generation,2026,Nauka i tekhnika,Peer-reviewed,10.52058/2786-6025-2026-4(58)-2631-2644
+88,Excluded (quality),EC6: self-published single-person report,Zero Human Code: Building Operational Software with AI Coding Agents Without Code Inspection,2026,Zenodo,Preprint,10.5281/zenodo.18244547
+89,Excluded (abstract),EC4: replication package only; paper not yet available,Artifacts - Hacking To The Gate: Lessons from SDD in a Hackathon,2026,Zenodo,Preprint,10.5281/zenodo.24409191
+90,Excluded (abstract),"EC2: whitepaper, no evaluation","Agentic Architecture for Software Development: Context Engineering, Specs, Agent Operations",2026,Zenodo,Preprint,10.5281/zenodo.24361806
+91,Excluded (abstract),"EC1: traceability recovery, no generation",Rethinking Requirement-to-Code Traceability: Single- and Multi-Agent Approaches,2026,arXiv,Preprint,10.48550/arxiv.2611.09162
+92,Excluded (abstract),"EC1: constrained decoding, not a dev workflow",Specification-Guided Generation for Large Language Models,2026,arXiv,Preprint,10.48550/arxiv.2610.41511
+93,Excluded (abstract),EC2: presentation,"Ten Projects, Two Teams, One Question: How Does AI Impact Development?",2026,Zenodo,Preprint,10.5281/zenodo.22755706
+94,Excluded (abstract),EC2: recorded live session,Spec-Driven Development with AI Agents: A Brownfield Walkthrough,2026,Zenodo,Preprint,10.5281/zenodo.23327623
+95,Excluded (abstract),"EC2: self-published, no evaluation evident",IntentSpec: Explicit Interpretation and Independent Verification for AI-Accelerated RE,2026,Zenodo,Preprint,10.5281/zenodo.23326036
+96,Excluded (abstract),EC2: self-published whitepaper series,"The Fabric Data Platform Kit: Spec-Driven, Parity-Gated Analytics Delivery",2026,Zenodo,Preprint,10.5281/zenodo.23327093
+97,Excluded (abstract),"EC2: self-published, no evaluation evident",The AI Velocity Paradox: Mitigating Specification Drift in Coding Agents,2026,Zenodo,Preprint,10.5281/zenodo.23262894
+98,Excluded (abstract),"EC1: architecture design, no code generation",From Textual Requirements to Microservice Architectures: LLM-Based Design Synthesis,2026,JSERD,Peer-reviewed,10.5753/jserd.2026.7957
+99,Excluded (abstract),"EC2: protocol only, no results",QUALTAN: Governed Agentic Architecture for Spec-Driven Autonomous Testing,2026,IJSREM,Peer-reviewed,10.55041/ijsrem67868
+100,Excluded (abstract),EC1: code-to-spec reconstruction,Specification-Driven Data Architecture Reconstruction,2026,arXiv,Preprint,10.48550/arxiv.2609.13929
+101,Excluded (abstract),EC1: documentation summarization,A Spec-Driven Approach for Source Code Summarization of COBOL Legacy Systems,2026,SBES,Peer-reviewed,10.5753/sbes.2026.27517
+102,Excluded (abstract),EC2: presentation,Spec-Driven Scientific Workflows with Coding Agents: Lessons from CESM,2026,Zenodo,Preprint,10.5281/zenodo.22558911
+103,Excluded (abstract),"EC1: model training, not a workflow",SpecCoder: Specification-Aware Code Generation with Curriculum RL,2026,arXiv,Preprint,10.48550/arxiv.2609.06041
+104,Excluded (abstract),IC3: not in English,LLMs for Code Generation: Approaches to Reducing Non-determinism (Russian),2026,Prog. Products & Systems,Peer-reviewed,10.15827/0236-235x.155.339-350
+105,Excluded (abstract),EC2: position paper,Spec Driven Development: A Structured Alternative to Vibe Coding,2026,Zenodo,Preprint,10.5281/zenodo.22286803
+106,Excluded (abstract),"EC1: data governance, no code generation",Specification-delta-driven Data Governance in Lakehouse Platforms,2026,arXiv,Preprint,10.48550/arxiv.2608.19838
+107,Excluded (abstract),EC1: requirements generation only,LLMs for Specification-Driven Automated Requirements Generation,2026,Zenodo,Preprint,10.5281/zenodo.21834792
+108,Excluded (abstract),EC2: self-published reference architecture,SDD-First Multi-Agent Orchestration Harness for Enterprise Development,2026,Zenodo,Preprint,10.5281/zenodo.21185130
+109,Excluded (abstract),"EC1: agentic AI systems, not coding agents",Small Language Models and SDD for High-Accuracy Agentic AI Systems,2026,IJISDS,Peer-reviewed,10.67231/qqk79s36
+110,Excluded (abstract),EC2: tutorial,Collaborative LLM Agents for End-to-End Software Development,2026,WWW Companion,Peer-reviewed,10.1145/3774905.3793914
+111,Excluded (abstract),"EC1: QA tool, not generation",SpecLens: Specification-Driven AI-Assisted Artifact for Frontend QA (thesis),2026,NVA Norway,Thesis,
+112,Excluded (abstract),EC1: traceability tool,PRDTrace: GenAI Tool for Requirements-to-Code Traceability,2026,AICCONF,Peer-reviewed,10.1109/aicconf69182.2026.11600713
+113,Excluded (abstract),"EC1: prompt engineering, no agents",Requirements-Driven Prompt Engineering for Simulation Software Development,2026,ODU Digital Commons,Peer-reviewed,
+114,Excluded (abstract),EC2: position paper,From Vibe to Value: How SDD Professionalizes AI Coding,2026,Zenodo,Preprint,10.5281/zenodo.19257906
+115,Excluded (abstract),EC2: position paper,The Spec Is the Software,2026,Zenodo,Preprint,10.5281/zenodo.18260063
+116,Excluded (abstract),EC3: book; chapter #32 already included,Spec-Driven Development: From Specs to Code with AI Agents (book),2026,Apress,Book,10.1007/979-8-8688-2851-5
+117,Excluded (abstract),IC3: not in English,Automação no desenvolvimento de software assistido por IA (Portuguese),2026,Revista E&S,Peer-reviewed,10.22167/2675-6528-202600596
+118,Excluded (abstract),"EC2: self-published, no evaluation evident",Spec-Grounded Modernization of Brownfield Software Systems,2025,Zenodo,Preprint,10.5281/zenodo.21480920
+119,Excluded (abstract),"EC1: UI design, not code development",SpecifyUI: Iterative UI Design Intent via Structured Specifications and GenAI,2025,arXiv,Preprint,10.48550/arxiv.2509.07334
+120,Excluded (abstract),"EC1: test generation from user stories, no agents",LLM-based Multi-stage Test Case Generation from User Stories,2024,SEKE,Peer-reviewed,10.18293/seke2024-087
+121,Excluded (abstract),EC2: opinion paper,Building Living Software Systems with Generative & Agentic AI,2024,arXiv,Preprint,10.48550/arxiv.2408.01768
+122,Excluded (abstract),EC1: traceability,Code Gradients: Towards Automated Traceability of LLM-Generated Code,2024,RE,Peer-reviewed,10.1109/re59067.2024.00038

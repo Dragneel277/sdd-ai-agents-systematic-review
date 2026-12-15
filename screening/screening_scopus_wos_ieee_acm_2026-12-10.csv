@@ -1,0 +1,147 @@
+Base,ID,Ano,Título,Fonte,Duplicado de (screening anterior #),Decisão,Motivo
+Scopus,EID 105043748205,2026,A Multiagent Architecture of Requirement-Driven Mechanical System Optimization,Journal of Mechanical Design,,Excluído (título),"EC1: engenharia mecânica, não desenvolvimento de software"
+Scopus,EID 105053926513,2026,TreeSegAgent: Agentic tree instance segmentation via a multi-anchor pipeline,Methods in Ecology and Evolution,,Excluído (título),EC1: ecologia/segmentação de imagem
+Scopus,EID 105041088185,2026,Specification-driven code translation powered by Large Language Models: How far are we?,Journal of Systems and Software,79,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105047685332,2026,Active learning for interactive prompt clarification in safety-critical programmable logic controller code generation,Applied Soft Computing,,Excluído (resumo),"IC5: domínio industrial específico (PLC), coerente com a exclusão do caso automóvel; decisão do Ruben a 10 dez"
+Scopus,EID 105054987794,2026,Spec-Graph Meta-framework for AI-Assisted Software Development: An Industry Case,AgenticDev 2026 (ASE workshop),21,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105055452076,2026,Spec2COBOLRot: An Agentic-AI Degradation Loop for Realistic COBOL Corpus Generation,AISM 2026 (ASE workshop),,Excluído (título),"EC1: geração de corpus COBOL, não fluxo de desenvolvimento"
+Scopus,EID 105055120609,2026,Specification-Guided Synthesis of Deadlock-Free Communication Protocol Refinements with Large Language Models,ASE 2026,,Excluído (resumo),"EC1: síntese formal de protocolos, não fluxo SDD"
+Scopus,EID 105055185031,2026,WiseSpec: Requirements-Driven Agents for Code Generation,ASE 2026,17,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105055150901,2026,From Vibe to Spec: An Empirical Study to Demystify Specifications in Code Generation,ASE 2026,6,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105055109725,2026,Refine2Diff: Detecting Protocol Specification-Implementation Inconsistencies via Specification-Driven Code Refinement,ASE 2026,,Excluído (título),EC1: deteção de inconsistências em protocolos
+Scopus,EID 105055275766,2026,From Generation to Governance: A Conceptual Framework for Specification-Driven Development with Large Language Models,MODELS-C 2026,19,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105041031068,2026,"A structured LLM prompt engineering framework for generating quality, performant simulation code for classical and quantum computing",Simulation,,Excluído (resumo),"EC1: é prompt engineering (um prompt estruturado por pedido), não um fluxo SDD com especificação persistente; IC5: domínio de simulação (geração de números aleatórios). Confirmado pelo Ruben a 10 dez"
+Scopus,EID 105030323733,2026,From privacy to trust in the agentic era: a taxonomy of challenges in trustworthy federated learning through the lens of trust report 2.0,Information Fusion,,Excluído (título),EC1: aprendizagem federada
+Scopus,EID 105045823853,2026,LLM-Assisted Repository-Level Generation with Structured Spec-Driven Engineering,FSE Companion 2026,7,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105045831731,2026,Industrial Deployment of an AI Multi-Agent System for Requirements-Driven Code Verification,FSE Companion 2026,46,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105045852633,2026,LLM-based Specification-Driven Test Oracle Enhancement,FSE Companion 2026,,Excluído (título),"EC1: oráculos de teste, não geração guiada por especificação"
+Scopus,EID 105045095606,2026,A Spec-Driven Workflow for AI-Assisted Domain-Driven Development: Insights from Practice,LLM4Code 2026,22,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105044590457,2026,From Code Review to Spec-Driven Contracts: A Vision for Auditable AIWare Systems,AIware 2026,52,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105038389352,2026,Design Reuse Via Automated Requirements-Driven Retrieval: A Framework for Electronic Hardware,J. Computing and Information Science in Engineering,,Excluído (título),EC1: hardware eletrónico
+Scopus,EID 105046424285,2026,Constructing CEFR-Aligned English Reading Assessments with AI: A Practical Guide for Thai English Teachers in Higher Education,LEARN Journal,,Excluído (título),EC1: educação/língua inglesa
+Scopus,EID 105043331292,2026,SERTG: Test Script Generation for Domain-Specific Software via Summary-Enhanced RAG and Two-Stage Agentic Strategy,Advances in Transdisciplinary Engineering,,Excluído (título),EC1: scripts de teste via RAG
+Scopus,EID 105052948807,2026,A Knowledge Organization Framework for the Design of Decision-Analysis Thematic Map,Journal of Geomatics,,Excluído (título),EC1: cartografia
+Scopus,EID 105041326609,2026,Expecto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles,PACMPL,,Excluído (título),EC1: extração de especificações formais para oráculos
+Scopus,EID 105036873485,2026,From Language to Prototype: An End-to-End Inverse Design Framework for Diplexers in Mobile Communication Using Multifidelity Learning,IEEE T-MTT,,Excluído (título),EC1: micro-ondas/hardware
+Scopus,EID 105041986607,2026,Collaborative LLM Agents for End-to-End Software Development,WWW Companion 2026,110,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105034492392,2026,Synergistic enhancement of requirement-to-code traceability: A framework combining large language model based data augmentation and an advanced encoder,Information and Software Technology,,Excluído (título),"EC1: rastreabilidade requisitos-código, não geração"
+Scopus,EID 105037772609,2026,When Specifications Meet Reality: Uncovering API Inconsistencies in Ethereum Infrastructure,PACMPL OOPSLA1,,Excluído (título),EC1: APIs Ethereum
+Scopus,EID 105046176926,2026,PRDTrace: A GenAI-Powered Tool for Automated Requirements-to-Code Traceability Analysis,AICCONF 2026,112,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105041620567,2026,"Large Language Models for Software Vulnerability Detection: A Survey of Methods, Evaluation, and Future Trends",GAIIS 2026,,Excluído (título),EC1: survey de deteção de vulnerabilidades
+Scopus,EID 105027328978,2026,Iterative Requirements-Driven Business Process Modeling and Verification with Large Language Models,Applied Sciences,,Excluído (título),EC1: modelação de processos de negócio
+Scopus,EID 105045989587,2026,Toward a Requirements-Driven Neuro-Symbolic Approach to Developing Trustworthy AI Agent Systems,CEUR WS 4229,,Excluído (título),"EC1/EC5: sistemas de agentes, proposta inicial"
+Scopus,EID 105052953416,2026,TrustTwin: World-Model-Enhanced Twins for Trustworthy AIoT Decision Making,ICCC Workshops 2026,,Excluído (título),EC1: AIoT
+Scopus,EID 105058302213,2026,SemSpec-6G: A Semantic Specification-Driven Adaptive Resource Allocation Framework for 6G Edge Networks with Large Language Model Understanding,IEEE Access,,Excluído (título),EC1: redes 6G
+Scopus,EID 105058474318,2026,Causally-Grounded Generation: LLM-Based Analog Circuit Synthesis via Causal Hierarchy,ISEDA 2026,,Excluído (título),EC1: circuitos analógicos
+Scopus,EID 105054089366,2026,A Tool for End-to-End Analytics: From Multi-driven Analytical Modeling to Goal-oriented Data Storytelling,CEUR WS 4279,,Excluído (título),EC1: analytics
+Scopus,EID 105045398376,2026,Structure-Aware NL-to-SQL for SFC Provisioning via AST-Masking Empowered Language Models,IEEE ICC 2026,,Excluído (título),EC1: NL-to-SQL em redes
+Scopus,EID 105040626443,2026,Specification-Driven Application Skeleton Generation Using a Multi-agent System,LNCS 16427,49,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105045247881,2026,Evaluating AI-Generated Code Quality across Prompting Strategies,JCSSE 2026,12,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105034986285,2026,OSVBENCH: Benchmarking LLMs on Specification Generation Tasks for Operating System Verification,AAAI 2026,,Excluído (título),EC1: geração de especificações para verificação de SO
+Scopus,EID 105052118901,2026,From Sketches to Specs: AI-Assisted Lightweight Metamodeling for Spec-Driven Development,REW 2026,65,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105022926670,2026,Specification-Guided Repair of Arithmetic Errors in Dafny Programs Using LLMs,LNCS 16192,,Excluído (título),EC1: reparação de programas Dafny
+Scopus,EID 105042237525,2026,Knowledge Graph-Driven Automated Generation of SystemVerilog Assertions from Design Specifications,SaTC 2026,,Excluído (título),EC1: asserções SystemVerilog
+Scopus,EID 105055315707,2026,Dataset-Aware Prompting for Requirements-to-Code Traceability Link Recovery,CCSB 2026,,Excluído (título),EC1: rastreabilidade
+Scopus,EID 105045829158,2026,"Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC",USENIX FAST 2026,,Incluído (texto integral),"Resumo: especificação multi-parte como blueprint que guia agentes LLM a gerar e evoluir o código (SDD) | Texto integral lido (USENIX, acesso aberto): SpecFS passa centenas de testes de regressão ao nível de uma versão manual e integra 10 funcionalidades do Ext4. INCLUÍDO, confirmado pelo Ruben a 10 dez (RQ1+RQ2)"
+Scopus,EID 105054710698,2026,Aligning Model-Driven Engineering and Spec-Driven Development for Agentic AI Software Engineering,Journal of Object Technology,47,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105054916771,2026,Execution Control Harness for Governed LLM-Based Code Generation,IISA 2026,11,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105050648973,2026,Letting the AI Decide What the AI Should Code? on Responsibility and Accountability in Requirements-Driven Software Evolution,RE 2026,24,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105048898121,2026,R2Code: A Self-Reflective LLM Framework for Requirements-to-Code Traceability,COMPSAC 2026,,Excluído (título),EC1: rastreabilidade
+Scopus,EID 105059149273,2026,Re-Imagining Software Visualization for Spec-Driven Development,VISSOFT 2026,51,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105054259528,2026,AI-Assisted Service Assurance for Railway PIDS: A Requirement-Driven Digital Triplet Framework for Automated Urban Rail Operations,ICISS 2026,,Excluído (título),EC1: ferrovia/digital twin
+Scopus,EID 105015493217,2026,A Specification-Driven Approach to Embedded FDIR Code Generation,LNCS 16040,,Excluído (resumo),IC: não usa LLM/agentes (geração a partir de especificação formal)
+Scopus,EID 105050540957,2026,MASRE: Multi-Agent Structural Reasoning for Explainable Requirement-to-Code Traceability,SEKE 2026,,Excluído (título),EC1: rastreabilidade
+Scopus,EID 105050158071,2026,SpiceDiff Agent Simulation Efficient LLM Guided Planning for Specification Driven Analog Circuit Netlist Repair,IEEE TCAD,,Excluído (título),EC1: circuitos analógicos
+Scopus,EID 105049630376,2026,AI-Assisted Automated Design of Multi-Stage MMIC Power Amplifiers in 150-nm GaN-on-SiC Technology,IEEE TCAS-I,,Excluído (título),EC1: amplificadores MMIC
+Scopus,EID 105043925691,2026,Man-LLM Shared Graph Workspace: Spec-First NL-To-VIS via Serialisation,CCIS 3085,,Excluído (título),EC1: visualização NL-to-VIS
+Scopus,EID 105045769385,2026,Configuration-Driven RTL Port Initialization with LLM-Assisted Inference,IEEE Design and Test,,Excluído (título),EC1: RTL/hardware
+Scopus,EID 105049150666,2026,TraceGuard: A Multi-Agent Debate Framework for False Positive Filtering,JCC 2026,,Excluído (título),EC1: filtragem de falsos positivos
+Scopus,EID 105018575365,2025,What Should We Engineer in Prompts? Training Humans in Requirement-Driven LLM Use,ACM TOCHI,,Excluído (resumo),"EC1: articulação de requisitos em prompts gerais, não geração de código"
+Scopus,EID 105006661417,2025,Generative Artificial Intelligence-Enabled Facility Layout Design Paradigm,Applied Sciences,,Excluído (título),EC1: layout fabril
+Scopus,EID 105035191937,2025,Enhancing Requirement-to-Code Traceability via Chain-of-Thought Prompting in Large Language Models,APSEC 2025,,Excluído (título),EC1: rastreabilidade
+Scopus,EID 105037106535,2025,Integrated LLM for Effective Messaging,AIST 2025,,Excluído (título),EC1: mensagens
+Scopus,EID 105034668621,2025,Requirements Development and Formalization for Reliable Code Generation: A Multi-Agent Vision,ASE 2025,37,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105038852391,2025,Multi-driven and LLM-assisted Analytical Modeling: Evaluation in an Industrial Case,CEUR WS 4099,,Excluído (título),EC1: modelação analítica
+Scopus,EID 105020016390,2025,Smells Like Trouble: Investigating the Impact of Requirements Quality on LLM-Supported Software Engineering,RE 2025,38,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105034967446,2025,Knowledge Automation and Requirements Analysis in E-Commerce Fraud Detection,ISSE 2025,,Excluído (título),EC1: deteção de fraude
+Scopus,EID 105035736485,2025,Systematizing AI-Assisted Web Development with the C.O.M.P.A.S.S. Framework and D.I.A.L. Cycle,SCOReD 2025,86,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105010295429,2025,LiSSA: Toward Generic Traceability Link Recovery Through Retrieval-Augmented Generation,ICSE 2025,,Excluído (título),EC1: rastreabilidade
+Scopus,EID 105033715029,2025,AI Augmented Software Engineering - A Case of Competency-Based Education and its Institutional Effectiveness,ITT 2025,,Excluído (título),EC1: educação
+Scopus,EID 105035726490,2025,Orchestrating Intelligence: Towards A Framework for AI-Augmented Software Engineering Education,ICAMAC 2025,,Excluído (título),EC1: educação
+Scopus,EID 105020014968,2025,From Requirements to Code: Understanding Developer Practices in LLM-Assisted Software Engineering,RE 2025,10,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 85215782156,2025,Towards Specification-Driven LLM-Based Generation of Embedded Automotive Software,LNCS 15217 (AISoLA),39,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 105020018601,2025,Automatic Multi-level Feature Tree Construction for Domain-Specific Reusable Artifacts Management,RE 2025,,Excluído (título),EC1: gestão de artefactos reutilizáveis
+Scopus,EID 85211117420,2024,Knowing The Spec to Explore The Design via Transformed Bayesian Optimization,DAC 2024,,Excluído (título),EC1: otimização de design de circuitos
+Scopus,EID 85193681676,2024,A journey with ASMETA from requirements to code: application to an automotive system with adaptive features,STTT,,Excluído (resumo),"IC: métodos formais ASMETA, sem LLM"
+Scopus,EID 85215507083,2024,Concept of an initial requirements-driven factory layout planning and synthetic expert verification for industrial simulation based on LLM,INDIN 2024,,Excluído (título),EC1: layout fabril
+Scopus,EID 85203109768,2024,Requirements-Driven Slicing of Simulink Models using LLMs,REW 2024,,Excluído (título),EC1: slicing de modelos Simulink
+Scopus,EID 85202706646,2024,Requirements are All You Need: From Requirements to Code with LLMs,RE 2024,40,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 85202781451,2024,Code Gradients: Towards Automated Traceability of LLM-Generated Code,RE 2024,122,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 85218639226,2024,An LLM-based Multi-stage Approach for Automated Test Case Generation from User Stories,SEKE 2024,120,Duplicado,Já triado na pesquisa de 26 nov
+Scopus,EID 85178200737,2023,"Plan, Generate and Match: Scientific Workflow Recommendation with Large Language Models",LNCS 14419,,Excluído (título),EC1: recomendação de workflows científicos
+Scopus,EID 85182388985,2023,IoTMoF: A Requirements-Driven Modelling Framework for IoT Systems,MODELS-C 2023,,Excluído (título),EC1: modelação IoT
+Scopus,EID 85151054861,2023,Specification-Driven Code Generation for Inter-parameter Dependencies in Web APIs,LNCS 13821,,Excluído (resumo),"IC: geração de código a partir de especificação de API, sem LLM"
+WoS,WOS:001790849600001,2026,Specification-driven code translation powered by Large Language Models: How far are we?,,,Duplicado,Também no Scopus
+WoS,WOS:001873924300008,2026,Collaborative LLM Agents for End-to-End Software Development,,,Duplicado,Também no Scopus
+WoS,WOS:001708920300002,2025,Multi-driven and LLM-assisted Analytical Modeling: Evaluation in an Industrial Case,,,Duplicado,Também no Scopus
+WoS,WOS:001894308500021,2026,Observatory software management in the era of AI-assisted software engineering,,,Excluído (resumo),"EC1: gestão de software em observatório, AI-assisted SE geral, não SDD"
+WoS,WOS:001756347300038,2025,Orchestrating Intelligence: Towards A Framework for AI-Augmented Software Engineering Education,,,Duplicado,Também no Scopus
+WoS,WOS:001657160500001,2026,Iterative Requirements-Driven Business Process Modeling and Verification with Large Language Models,,,Duplicado,Também no Scopus
+WoS,WOS:001300544600030,2024,Code Gradients: Towards Automated Traceability of LLM-Generated Code,,,Duplicado,Também no Scopus
+WoS,WOS:001743254200001,2026,From Language to Prototype: An End-to-End Inverse Design Framework for Diplexers in Mobile Communication Using Multifidelity Learning,,,Duplicado,Também no Scopus
+WoS,WOS:001300544600023,2024,Generating Test Scenarios from NL Requirements using Retrieval-Augmented LLMs: An Industrial Study,,,Excluído (título),EC1: cenários de teste a partir de requisitos
+WoS,WOS:001300544600041,2024,Requirements are All You Need: From Requirements to Code with LLMs,,,Duplicado,Também no Scopus
+WoS,WOS:001712072200109,2025,Knowledge Automation and Requirements Analysis in E-Commerce Fraud Detection,,,Duplicado,Também no Scopus
+WoS,WOS:001722269300016,2026,Specification-Guided Repair of Arithmetic Errors in Dafny Programs Using LLMs,,,Duplicado,Também no Scopus
+WoS,WOS:001785540400001,2026,When Specifications Meet Reality: Uncovering API Inconsistencies in Ethereum Infrastructure,,,Duplicado,Também no Scopus
+WoS,WOS:001532142500009,2025,Towards Specification-Driven LLM-Based Generation of Embedded Automotive Software,,,Duplicado,Também no Scopus
+WoS,WOS:001894499900078,2026,TrustTwin: World-Model-Enhanced Twins for Trustworthy AIoT Decision Making,,,Duplicado,Também no Scopus
+WoS,WOS:001733909100070,2025,Smells Like Trouble: Investigating the Impact of Requirements Quality on LLM-Supported Software Engineering,,,Duplicado,Também no Scopus
+WoS,WOS:001706323100265,2025,Multi-Modal Requirements Data-based Acceptance Criteria Generation using LLMs,,,Excluído (título),EC1: critérios de aceitação
+WoS,WOS:001538318100109,2025,LiSSA: Toward Generic Traceability Link Recovery through Retrieval-Augmented Generation,,,Duplicado,Também no Scopus
+WoS,WOS:001852140500001,2026,Active learning for interactive prompt clarification in safety-critical programmable logic controller code generation,,,Duplicado,Também no Scopus
+WoS,WOS:001754551700001,2026,Design Reuse Via Automated Requirements-Driven Retrieval: A Framework for Electronic Hardware,,,Duplicado,Também no Scopus
+WoS,WOS:001812431900018,2026,"Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC",,,Duplicado,Também no Scopus
+WoS,WOS:001733909100039,2025,Automatic Multi-level Feature Tree Construction for Domain-Specific Reusable Artifacts Management,,,Duplicado,Também no Scopus
+WoS,WOS:001921533000044,2026,Letting the AI Decide What the AI Should Code? On Responsibility and Accountability in Requirements-Driven Software Evolution,,,Duplicado,Também no Scopus
+WoS,WOS:001733909100024,2025,From Requirements to Code: Understanding Developer Practices in LLM-Assisted Software Engineering,,,Duplicado,Também no Scopus
+WoS,WOS:001576368900014,2026,A Specification-Driven Approach to Embedded FDIR Code Generation,,,Duplicado,Também no Scopus
+WoS,WOS:001897408400004,2026,"A structured LLM prompt engineering framework for generating quality, performant simulation code for classical and quantum computing",,,Duplicado,Também no Scopus
+WoS,WOS:001868232600001,2026,AI-Assisted Automated Design of Multi-Stage MMIC Power Amplifiers in 150-nm GaN-on-SiC Technology,,,Duplicado,Também no Scopus
+WoS,WOS:001226716000001,2024,A journey with ASMETA from requirements to code: application to an automotive system with adaptive features,,,Duplicado,Também no Scopus
+WoS,WOS:000999087900025,2023,Specification-Driven Code Generation for Inter-parameter Dependencies in Web APIs,,,Duplicado,Também no Scopus
+WoS,WOS:001927202800001,2026,An Architecture-Aware Flutter Code Generation Framework for Enforcing Clean Architecture and Behavioral Design Patterns,,,Excluído (resumo),"IC: geração de código por template/arquitetura, sem foco em LLM/especificação"
+WoS,WOS:001137051500047,2023,IoTMoF: A Requirements-Driven Modelling Framework for IoT Systems,,,Duplicado,Também no Scopus
+WoS,WOS:001907291700001,2026,TreeSegAgent: Agentic tree instance segmentation via a multi-anchor pipeline,,,Duplicado,Também no Scopus
+WoS,WOS:001883735900003,2026,"Tressoir: Unifying Online, Offline, and HIL Design and Evolution of Multi-Agent Systems via Interpretable Blueprints",,,Excluído (resumo),"EC1: desenho de sistemas multi-agente, não desenvolvimento de software guiado por spec"
+WoS,WOS:001159757300007,2023,"Plan, Generate and Match: Scientific Workflow Recommendation with Large Language Models",,,Duplicado,Também no Scopus
+WoS,WOS:001769295700164,2024,Concept of an initial requirements-driven factory layout planning and synthetic expert verification for industrial simulation based on LLM,,,Duplicado,Também no Scopus
+WoS,WOS:001706323100335,2025,Requirements Development and Formalization for Reliable Code Generation: A Multi-Agent Vision,,,Duplicado,Também no Scopus
+WoS,WOS:001921528400045,2026,From Sketches to Specs: AI-Assisted Lightweight Metamodeling for Spec-Driven Development,,,Duplicado,Também no Scopus
+WoS,WOS:001901653600013,2026,Toward a Requirements-Driven Neuro-Symbolic Approach to Developing Trustworthy AI Agent Systems,,,Duplicado,Também no Scopus
+WoS,WOS:001304537500010,2024,Requirements-driven Slicing of Simulink Models Using LLMs,,,Duplicado,Também no Scopus
+WoS,WOS:001447271200138,2024,Knowing The Spec to Explore The Design via Transformed Bayesian Optimization,,,Duplicado,Também no Scopus
+WoS,WOS:001856231900004,2026,SciOn: An AI-Friendly Framework for Reliable Scientific Application Development,,,Incluído (texto integral),"Texto integral lido (PEARC 2026, 8 pp., ACM): agentes de IA escrevem especificações validadas que são compiladas em IR; avaliação numa aplicação real (Indiana Hydro-Drought Explorer) com injeção cega de falhas: esforço de reparação pelo agente e custo de adaptação a requisitos novos. RQ1+RQ2. Confirmado pelo Ruben a 10 dez"
+WoS,WOS:001826930300011,2026,Man-LLM Shared Graph Workspace: Spec-First NL-To-VIS via Serialisation,,,Duplicado,Também no Scopus
+WoS,WOS:001911485800001,2026,ExPECto: Extracting Formal Specifications from Natural Language Description for Trustworthy Oracles,,,Duplicado,Também no Scopus
+WoS,WOS:001896862900203,2026,A Hybrid Approach Combining Information Retrieval and Large Language Models for Traceability Link Recovery,,,Excluído (título),EC1: rastreabilidade
+IEEE Xplore,10.1109/PAINE71115.2026.11819990,2026,LLM-Guided Automated Assertion Generation Enhanced by Machine Learning,PAINE 2026,,Excluído (título),EC1: hardware/asserções
+ACM DL,10.1145/3861043.3861047,2026,Toward Spec-Driven Generation of Serverless Workflows with LLMs,Workshop AI and Serverless (ACM),,Não obtido,A página da ACM não oferece PDF (verificado pelo Ruben a 10 dez); voltar a tentar antes de fechar a revisão
+ACM DL,10.1145/3842652.3843194,2026,"Specifications for Humans, Agents, and Tooling: BOSQUE API (BAPI) Tooling",SDD Life Cycle Workshop (ACM),,Excluído (texto integral),"Texto integral lido (6 pp.): tool paper que descreve o ecossistema BAPI, com exemplos ilustrativos e sem avaliação empírica. Excluído por qualidade (QA: sem avaliação). Pode ser citado no Background | Confirmado pelo Ruben a 10 dez"
+ACM DL,10.1145/3797091,2026,OCPPuzz: Specification-Driven Fuzzing of Charging Station Management Systems with LLMs,Proc. ACM Softw. Eng.,,Excluído (título),EC1: fuzzing
+ACM DL,10.1145/3744706,2026,Specification-Guided Reinforcement Learning,Commun. ACM,,Excluído (título),EC1: aprendizagem por reforço
+ACM DL,,2026,SpecOps '26: Proceedings of the 1st International Workshop on Specification-Driven Development,ACM,,Excluído (título),Não é um estudo (volume de atas)
+ACM DL,10.1145/3832142,2026,LogicHunter: Testing LLM Agent Frameworks with an Agentic Oracle,Proc. ACM Softw. Eng.,,Excluído (título),EC1: teste de frameworks de agentes
+ACM DL,10.1145/3842652.3850234,2026,Unlocking Safe Agentic Autonomy through Verification (Keynote),SDD Life Cycle Workshop (ACM),,Excluído (título),EC5: keynote
+ACM DL,10.1145/3808132,2026,VulInstruct: Teaching LLMs Root-Cause Reasoning for Vulnerability Detection via Security Specifications,Proc. ACM Softw. Eng.,,Excluído (título),EC1: deteção de vulnerabilidades
+ACM DL,10.1145/3842650.3843177,2026,How Faithfully Do LLMs Implement Mutated Specifications? An Empirical Study of Grammar-Guided...,Workshop (ACM),,Excluído (resumo),EC1: testes de conformidade de protocolos
+ACM DL,,2026,Teaching Software Development in the GenAI Era: Experiences and Course Design,J. Comput. Sci. Coll.,,Excluído (título),EC1: ensino
+ACM DL,10.1145/3842652.3843198,2026,SPINACH: Inferring Properties of Web Applications for Property-Based Testing,SDD Life Cycle Workshop (ACM),,Excluído (título),EC1: testes baseados em propriedades
+ACM DL,10.1145/3842652.3850232,2026,Intent Formalization: Assessing the Quality of AI-Generated Formal Program Specifications,SDD Life Cycle Workshop (ACM),,Excluído (resumo),"EC5: resumo de palestra (""we will discuss""), sem estudo"
+ACM DL,10.1145/3812835.3814839,2026,Towards Trustworthy AIoT Systems: An Interaction-Centric Perspective,MobiSys (ACM),,Excluído (título),EC1: AIoT
+IEEE Xplore (screening anterior #48),10.23919/IIAI-AAICPS00095.2026.00030,2026,Enhancing Specification-Driven Development with LLM-Generated Transition Diagrams: An Empirical Evaluation,IIAI-AAI 2026 (IEEE),48,Incluído (texto integral),"Texto integral lido: fluxo SDD com diagramas de transição gerados por LLM e agent skills; 15 casos; completude de funcionalidades de 87,28% para 95,43% (estatisticamente significativo) sem aumentar a complexidade; 17 estratégias de geração de testes comparadas. RQ2. Confirmado pelo Ruben a 10 dez"
+Screening anterior #47,10.5381/jot.2026.25.2.c1,2026,Aligning Model-Driven Engineering and Spec-Driven Development for Agentic AI Software Engineering,Journal of Object Technology,47,Excluído (texto integral),"EC5: coluna de visão/posição; só um exemplo ilustrativo, sem avaliação controlada (lido a 10 dez, acesso aberto em jot.fm). Pode ir para o Background"
+Screening anterior #50,10.48550/arxiv.2601.03878,2026,Understanding Specification-Driven Code Generation with LLMs: An Empirical Study Design,arXiv,50,Excluído,Preprint (desenho de estudo); não é revisto por pares
+Screening anterior #45,,2026,Evaluating Spec-Driven Workflows in Agentic Code Generation (thesis),Tese,45,Excluído,Tese; não é artigo revisto por pares
+Screening anterior #49,10.1007/978-3-032-19865-5_26,2026,Specification-Driven Application Skeleton Generation Using a Multi-agent System,LNCS (MEDI),49,Não obtido,"Texto integral pago, sem acesso pelo ISEC (testado a 10 dez)"
+Screening anterior #46,10.1145/3803437.3805221,2026,Industrial Deployment of an AI Multi-Agent System for Requirements-Driven Code Verification,FSE Companion 2026,46,Texto integral,"Texto integral obtido (11 pp.). ARC-V na JPMorganChase: agentes LLM avaliam requisitos e verificam o código contra os requisitos; 79% de defeitos descobertos cedo. Proposta: INCLUIR (RQ2/RQ3, verificação guiada por especificação). Aguarda ok do Ruben"

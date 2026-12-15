@@ -1,0 +1,21 @@
+N,Título,Ano,Venue,DOI,Fonte
+1,Requirements are All You Need: From Requirements to Code with LLMs,2024,RE,https://doi.org/10.1109/re59067.2024.00049,OpenAlex/IEEE (26 nov)
+2,From Requirements to Code: Developer Practices in LLM-Assisted SE,2025,RE,https://doi.org/10.1109/re63999.2025.00032,OpenAlex/IEEE (26 nov)
+3,A Spec-Driven Workflow for AI-Assisted Domain-Driven Development: Insights from Practice,2026,LLM4Code,https://doi.org/10.1145/3786181.3788721,OpenAlex/IEEE (26 nov)
+4,Benchmarking Planning in AI Coding Agents: Cross-Model Study of Four Planning Surfaces,2026,Eng. Proc. (MDPI),https://doi.org/10.3390/engproc2026153011,OpenAlex/IEEE (26 nov)
+5,Beyond Code Generation: Understanding AI-First Software Development in Practice,2026,SBES,https://doi.org/10.5753/sbes.2026.27553,OpenAlex/IEEE (26 nov)
+6,CARET: SDD Framework for Contract-Aware Repository Editing and Governed Agentic Code Generation,2026,Procedia CS,https://doi.org/10.1016/j.procs.2026.09.499,OpenAlex/IEEE (26 nov)
+7,COSPEC: Specification Elicitation Framework for Context Co-Construction with LLMs,2026,Software (MDPI),https://doi.org/10.3390/software5040044,OpenAlex/IEEE (26 nov)
+8,Enhancing Specification-Driven Development with LLM-Generated Transition Diagrams: An Empirical Evaluation,2026,IIAI-AAI (IEEE),https://doi.org/10.23919/IIAI-AAICPS00095.2026.00030,"OpenAlex (26 nov), texto integral 10 dez"
+9,Evaluating AI-Generated Code Quality across Prompting Strategies,2026,JCSSE,https://doi.org/10.1109/jcsse68839.2026.11596963,OpenAlex/IEEE (26 nov)
+10,Execution Control Harness for Governed LLM-Based Code Generation,2026,IISA,https://doi.org/10.1109/iisa71656.2026.11705535,OpenAlex/IEEE (26 nov)
+11,From Vibe to Spec: An Empirical Study to Demystify Specifications in Code Generation,2026,ASE,https://doi.org/10.1145/3832783.3837515,OpenAlex/IEEE (26 nov)
+12,Grounding AI Agents in Contracts: Empirical Evaluation of Spec-Driven Test Generation,2026,SDD Life Cycle Workshop,https://doi.org/10.1145/3842652.3843195,OpenAlex/IEEE (26 nov)
+13,Industrial Deployment of an AI Multi-Agent System for Requirements-Driven Code Verification (ARC-V),2026,FSE Companion,https://doi.org/10.1145/3803437.3805221,"OpenAlex (26 nov), texto integral 10 dez"
+14,LLM-Assisted Repository-Level Generation with Structured Spec-Driven Engineering,2026,FSE,https://doi.org/10.1145/3803437.3805567,OpenAlex/IEEE (26 nov)
+15,Letting the AI Decide What the AI Should Code? Responsibility in Requirements-Driven Software Evolution,2026,RE,https://doi.org/10.1109/re68928.2026.00050,OpenAlex/IEEE (26 nov)
+16,SciOn: An AI-Friendly Framework for Reliable Scientific Application Development,2026,PEARC (ACM),https://doi.org/10.1145/3785462.3815806,WoS (10 dez)
+17,"Sharpen the Spec, Cut the Code: A Case for Generative File System with SYSSPEC",2026,USENIX FAST,(sem DOI; usenix.org/conference/fast26/presentation/liu-qingyuan),Scopus/WoS (10 dez)
+18,Spec-Driven AI: A Multiagent Framework for Specification-Centric SDLC Automation,2026,ICSME,https://doi.org/10.1109/icsme67971.2026.00092,OpenAlex/IEEE (26 nov)
+19,Spec-Graph Meta-framework for AI-Assisted Software Development: An Industry Case,2026,Agentic AI SD Workshop,https://doi.org/10.1145/3843282.3844432,OpenAlex/IEEE (26 nov)
+20,WiseSpec: Requirements-Driven Agents for Code Generation,2026,ASE,https://doi.org/10.1145/3832783.3844573,OpenAlex/IEEE (26 nov)

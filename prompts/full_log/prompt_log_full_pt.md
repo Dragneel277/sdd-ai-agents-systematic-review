@@ -8,7 +8,7 @@ Ferramenta: Claude (Anthropic), usado no claude.ai, ligado à aplicação de des
 - **Prompts do autor:** os pedidos que o autor escreveu ao Claude, transcritos tal e qual (com gralhas), em português, com a data e a hora (Europe/Lisbon).
 - **Prompts internos:** as instruções que o Claude deu às ferramentas que usou (consultas OpenAlex, comandos às bases de dados, perguntas usadas para ler os textos integrais). Também estão transcritas tal e qual, porque também influenciam o resultado.
 - **O que a IA fez e o que o autor decidiu:** as decisões de inclusão, exclusão, notas de qualidade e título são do autor. A IA propôs e justificou; o autor confirmou ou corrigiu.
-- **Conversas completas:** as conversas originais estão exportadas como links de partilha (secção 5). São a fonte primária; este ficheiro é o índice.
+- **Fase de 26 nov a 3 dez:** as conversas originais foram apagadas; ver a secção 5.
 
 ## 1. Fases e papel da IA
 
@@ -58,7 +58,7 @@ Ferramenta: Claude (Anthropic), usado no claude.ai, ligado à aplicação de des
 | 15 dez, 19:03 | "the ideia is to show that i used ai but not that it did the wole work ok , include that im the one that defined the parametres and others things it has to show that me as a student  idid the workj and the intelectual properties and used ai just to help me ok" |
 | 15 dez, 19:09 | "ok vamos fazer tudo isto excepto o 4 ok , podes criar o repo e apenas inclui os prompts mais essencias nao inclui tudo prmpt por prompt faz com que aparece uso levce de ai mais ainda assim seja replicavelk" (decisão final, depois de discutida: prompts essenciais em PROMPTS.md e registo completo neste ficheiro) |
 
-As sessões anteriores (26 nov – 3 dez) estão nas conversas exportadas (secção 5).
+As sessões anteriores (26 nov – 3 dez) não estão disponíveis; ver a secção 5.
 
 ## 3. Prompts internos usados pelo Claude (10–15 dez 2026)
 
@@ -86,8 +86,5 @@ Script em Python incluído no pacote de replicação (`scripts/dedup.py`). Compa
 ## 4. Critérios aplicados pela IA na triagem (texto dado ao modelo)
 IC1–IC5 e EC1–EC6 tal como na Tabela de critérios do artigo. Mais duas regras impostas pelo autor a 10 dez: só estudos revistos por pares (preprints, teses e livros saem) e o corte de qualidade em 2,5.
 
-## 5. Conversas completas (a preencher pelo autor)
-Exportar cada conversa no claude.ai (menu da conversa → Share → copiar o link) e colar aqui:
-- Sessão de 26 nov 2026 (pesquisa e triagem iniciais): `<link>`
-- Sessão(ões) de 26 nov – 3 dez 2026 (redação da v2 e ditado): `<link>`
-- Sessão de 10–15 dez 2026 (pesquisas Scopus/WoS/IEEE/ACM, qualidade, versão final): `<link>`
+## 5. Fase de 26 nov a 3 dez 2026
+As conversas originais desta fase foram apagadas pelo autor e não puderam ser exportadas. Em vez delas, o `PROMPTS.md` (secção 4) contém **prompts de replicação reconstruídos a 15 dez 2026**. Não são transcrições literais; servem para obter os mesmos resultados (os ficheiros de triagem de 26 nov e as contagens do artigo).
